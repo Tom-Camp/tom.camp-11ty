@@ -35,7 +35,7 @@
     {
       "title": "Day 2 - Knoxville, Tennessee",
       "date": "Tue, 06/07/1890 - 19:50",
-      "body": "None of us slept at all last night scarcely - all up by 5:00 raving over the scenery as we began to climb the mountains. It is a sight to make an old man young. Several of us began to “feel the trip” about this time, but a breakfast at Asheville revived us considerably and when we reach Hot Springs, about 9:00, we were fully prepared to enjoy our day there. I scarcely recognized it as the same place I had see in '86 - the grounds particularly have been highly improved. The children were wild with delight and there is certainly much to see and enjoy in the beautiful farms, marble baths, swimming pools, handsome parlors, ballrooms. At 7:30p.m. We took the train expecting to go through to Cincinnati and stop over a day or so, but missed connection at Knoxville and here we are for the night.",
+      "body": "None of us slept at all last night scarcely - all up by 5:00 raving over the scenery as we began to climb the mountains. It is a sight to make an old man young. Several of us began to “feel the trip” about this time, but a breakfast at Asheville revived us considerably and when we reach Hot Springs, about 9:00, we were fully prepared to enjoy our day there. I scarcely recognized it as the same place I had seen in '86 - the grounds particularly have been highly improved. The children were wild with delight and there is certainly much to see and enjoy in the beautiful farms, marble baths, swimming pools, handsome parlors, ballrooms. At 7:30p.m. We took the train expecting to go through to Cincinnati and stop over a day or so, but missed connection at Knoxville and here we are for the night.",
       "location": "POINT (-83.9207392 35.9606384)",
       "waypoints": [
         {
@@ -53,6 +53,10 @@
         },
         {
           "src": "/img/tour/page004.webp"
+        },
+        {
+          "src": "/img/tour/hotsprings.webp",
+          "caption": "The Mountain Park Hotel, Hot Springs, North Carolina, circa 1890"
         },
         {
           "src": "/img/tour/Palace-HotelKnoxville.webp",
