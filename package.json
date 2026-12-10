@@ -6,6 +6,7 @@
   "scripts": {
     "start": "eleventy --serve",
     "build": "eleventy",
+    "format:check": "prettier --check .",
     "prepare": "husky"
   },
   "keywords": [],
@@ -13,11 +14,11 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.2"
+    "@11ty/eleventy": "^3.1.2",
+    "luxon": "^3.7.2"
   },
   "lint-staged": {
-    "*.{js,css,md}": "prettier --write",
-    "*.njk": "prettier --write --parser html"
+    "*.{js,css,md,json,yml,yaml,njk}": "prettier --write"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.4.4",
@@ -25,5 +26,8 @@
     "husky": "^9.1.7",
     "lint-staged": "^16.3.3",
     "prettier": "^3.8.1"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
