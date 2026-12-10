@@ -1,0 +1,55 @@
+# Commit messages follow Conventional Commits (@commitlint/config-conventional):
+#   npm runtime deps -> chore(deps): bump ...
+#   npm dev deps     -> chore(deps-dev): bump ...
+#   GitHub Actions   -> ci(deps): bump ...
+#
+# Version updates target develop. Security updates ignore target-branch and
+# open against the default branch (main).
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 10
+    # Wait for new releases to settle before proposing them (security updates
+    # ignore cooldowns and still open immediately).
+    cooldown:
+      default-days: 7
+      semver-major-days: 30
+    commit-message:
+      prefix: chore
+      prefix-development: chore
+      include: scope
+    # A dependency joins the first group it matches, so the named groups
+    # (all update types, majors included) must come before npm-minor-patch.
+    groups:
+      commitlint:
+        patterns:
+          - "@commitlint/*"
+      eleventy:
+        patterns:
+          - "@11ty/*"
+      npm-minor-patch:
+        update-types:
+          - minor
+          - patch
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      actions:
+        patterns:
+          - "*"
