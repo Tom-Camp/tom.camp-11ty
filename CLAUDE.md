@@ -7,7 +7,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm start        # build + dev server with live reload (eleventy --serve)
 npm run build    # one-off production build → outputs to _site/
+npm run release -- --skip.tag  # bump version, update CHANGELOG.md, and commit (commit-and-tag-version)
 ```
+
+Releases always use `--skip.tag`: the signed `vX.Y.Z` tag is made by hand on `main` after the release PR is
+merged, then `main` is merged back into `develop` so the next release can find the tag. The first release also
+needs `--first-release`, which keeps the version already in `package.json`.
+`CHANGELOG.md` is generated, so don't edit it by hand; it is listed in `.prettierignore`.
 
 There are no tests configured. There is no standalone lint command, but commits are gated by Husky hooks:
 

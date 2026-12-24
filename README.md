@@ -37,6 +37,7 @@ npm start    # build and serve at http://localhost:8080 with live reload
 | `npm start`            | Build the site and serve it with live reload            |
 | `npm run build`        | Build the site into `_site/`                            |
 | `npm run format:check` | Check formatting with Prettier (the same check CI runs) |
+| `npm run release`      | Bump the version and update `CHANGELOG.md`              |
 
 ## Project structure
 
@@ -116,6 +117,27 @@ GitHub Actions run the same checks as the hooks, so they apply even when the hoo
 
 Dependabot opens grouped update PRs against `develop` every Monday, for npm packages and for GitHub
 Actions. Security updates open against `main` right away.
+
+### Releases
+
+[commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) picks the next version
+from the Conventional Commits since the last release tag, updates `package.json`, `package-lock.json`, and
+`CHANGELOG.md`, and commits the result:
+
+```bash
+npm run release -- --skip.tag --dry-run # preview
+npm run release -- --skip.tag
+```
+
+The first release keeps the version already in `package.json` instead of bumping it:
+
+```bash
+npm run release -- --skip.tag --first-release
+```
+
+`--skip.tag` is there because the signed `vX.Y.Z` tag is made by hand on `main`, after the release PR is
+merged. Then merge `main` back into `develop`. The next release looks for that tag in the history of the
+branch it runs on, and without it the changelog lists every commit again.
 
 ## License
 
