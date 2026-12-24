@@ -452,7 +452,7 @@
       "location": "POINT (-122.6762071 45.5234515)",
       "images": [
         {
-            "src": "/img/tour/gold_five.webp",
+          "src": "/img/tour/gold_five.webp",
           "caption": "Found $5 gold piece, worth more $1,000 today"
         },
         {
@@ -572,8 +572,8 @@
       ],
       "images": [
         {
-            "src": "/img/tour/cliffhouse.webp",
-            "caption": "Cliff House at Sutro Heights, San Francisco, California, circa 1890"
+          "src": "/img/tour/cliffhouse.webp",
+          "caption": "Cliff House at Sutro Heights, San Francisco, California, circa 1890"
         },
         {
           "src": "/img/tour/page051.webp"
@@ -783,7 +783,7 @@
         },
         {
           "src": "/img/tour/eagle_gate.webp",
-            "caption": "Eagle Gate, Salt Lake City, Utah, circa 1890"
+          "caption": "Eagle Gate, Salt Lake City, Utah, circa 1890"
         },
         {
           "src": "/img/tour/gardo_house.webp",
@@ -909,7 +909,7 @@
           "src": "/img/tour/curecanti_needle.webp",
           "caption": "Curecanti Needle, Colorado"
         },
-         {
+        {
           "src": "/img/tour/marshall_pass.webp",
           "caption": "Marshall Pass, Colorado"
         },

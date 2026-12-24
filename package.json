@@ -6,24 +6,30 @@
   "scripts": {
     "start": "eleventy --serve",
     "build": "eleventy",
-    "prepare": "husky"
+    "format:check": "prettier --check .",
+    "prepare": "husky",
+    "release": "commit-and-tag-version"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.2"
+    "@11ty/eleventy": "^3.1.8",
+    "luxon": "^3.7.2"
   },
   "lint-staged": {
-    "*.{js,css,md}": "prettier --write",
-    "*.njk": "prettier --write --parser html"
+    "*.{js,css,md,json,yml,yaml,njk}": "prettier --write"
   },
   "devDependencies": {
-    "@commitlint/cli": "^20.4.4",
-    "@commitlint/config-conventional": "^20.4.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.2.4",
+    "commit-and-tag-version": "^13.6.2",
     "husky": "^9.1.7",
-    "lint-staged": "^16.3.3",
-    "prettier": "^3.8.1"
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
